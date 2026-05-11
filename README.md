@@ -6,11 +6,11 @@
 I'm a *Fullstack Software Developer* from Indonesia! I'm a freelance illustrator who pivoted to learning tech and software development.
 
 ## 🖥️ Languages and Stacks 
-[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=javascript,typescript,python)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=javascript,typescript,python,php)](https://github.com/syvixor/skills-icons)
 ### Front End
-[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=reactjs,reactnative,reactrouter,redux,nextjs,expo,tailwindcss,bootstrap)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=reactjs,reactnative,reactrouter,redux,nextjs,expo,tailwindcss,bootstrap,inertiajs)](https://github.com/syvixor/skills-icons)
 ### Back End
-[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=expressjs,postgresql,sequelize,mongodb,apollo,graphql,redis,nodejs)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?perline=15&i=expressjs,postgresql,sequelize,mongodb,apollo,graphql,redis,nodejs,laravel)](https://github.com/syvixor/skills-icons)
 
 ## 🎉 Trivia
 - 🤓 Like many software developers I'm a HUGE nerd
